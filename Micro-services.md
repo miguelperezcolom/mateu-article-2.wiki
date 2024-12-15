@@ -15,5 +15,8 @@ This is the list of micro services and databases used:
 
 Will add another one using Eventstoredb.
 
+## Communication
+We prefer asynchronous over synchronous calls.
+
 
 
